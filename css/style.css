@@ -1,0 +1,13 @@
+:root{--bg:#fff;--fg:#0a1a33;--alt:#eef4fc;--ac:#0757d8;--line:#c9d8ee;color-scheme:light}
+:root[data-theme=dark]{--bg:#08142a;--fg:#eef5ff;--alt:#102140;--ac:#52d6f4;--line:#29436e;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:5rem}body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,sans-serif}
+a{color:var(--ac)}:focus-visible{outline:3px solid var(--ac);outline-offset:2px}.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--bg);z-index:9}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}nav,section,footer{max-width:1100px;margin:auto;padding:1rem 5%}
+nav{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}nav b{font-size:1.3rem;margin-right:auto}#links{display:none;width:100%;order:9}#links.open{display:grid}#links a{text-decoration:none;color:var(--fg);padding:.4rem}#links a.on{color:var(--ac);font-weight:700}
+button,.btn,input,textarea{font:inherit;border:1px solid var(--ac);border-radius:8px;padding:.5rem .9rem;background:transparent;color:var(--fg)}button,.btn{cursor:pointer;text-decoration:none;display:inline-block}.main,button[aria-pressed=true]{background:var(--ac);color:var(--bg)}
+section{padding-block:3rem}h1{font-size:clamp(2.4rem,8vw,4rem);line-height:1.1;margin:0}h2{font-size:1.8rem}.hero{display:grid;gap:2rem;align-items:center}.hero img{width:100%;max-width:340px;border-radius:20px}.role{font-size:1.5rem;color:var(--ac);min-height:2.4rem}
+.row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:1.2rem}.card{background:var(--alt);border:1px solid var(--line);border-radius:14px;padding:1.2rem}.chip{border:1px solid var(--line);border-radius:99px;padding:.1rem .7rem;font-size:.85rem}
+.time{border-left:3px solid var(--ac);padding-left:1rem}form{display:grid;gap:.7rem;max-width:520px}dialog{background:var(--bg);color:var(--fg);border:1px solid var(--ac);border-radius:14px;max-width:min(600px,92vw)}
+#top{position:fixed;right:1rem;bottom:1rem;background:var(--bg)}.js section{opacity:0;transform:translateY(16px);transition:.5s}.js section.in{opacity:1;transform:none}
+@media(min-width:760px){.hero{grid-template-columns:35% 1fr}#menu{display:none}#links{display:flex;width:auto;order:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js section{opacity:1;transform:none;transition:none}}
